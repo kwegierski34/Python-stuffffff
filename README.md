@@ -1,3 +1,3 @@
 # Python-stuffffff
-PNJA
-Some stuff
+The aim of this repo is to do stuff for class.
+
